@@ -10,4 +10,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 # Default command
-CMD ["python", "train.py"]
+CMD ["python", "data_versioning/src/preprocess.py"]

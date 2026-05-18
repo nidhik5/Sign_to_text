@@ -3,8 +3,8 @@ import pandas as pd
 
 os.makedirs("data/processed", exist_ok=True)
 
-train = pd.read_csv("data/raw/sign_mnist_train.csv")
-test = pd.read_csv("data/raw/sign_mnist_test.csv")
+train = pd.read_csv("sign_mnist_train.csv/sign_mnist_train.csv")
+test = pd.read_csv("sign_mnist_test.csv/sign_mnist_test.csv")
 
 # Convert all columns to float32 first
 train = train.astype("float32")
