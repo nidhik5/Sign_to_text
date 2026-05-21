@@ -1,0 +1,36 @@
+{
+  "model_name": "DeepProgressiveCNN",
+  "final_train_accuracy": 1.0,
+  "final_val_accuracy": 0.9866145849227905,
+  "best_val_accuracy": 0.999023973941803,
+  "final_train_loss": 0.11376866698265076,
+  "final_val_loss": 0.14017431437969208,
+  "best_val_loss": 0.14017431437969208,
+  "total_epochs": 28,
+  "total_parameters": 627128,
+  "architecture": {
+    "blocks": 4,
+    "conv_layers": 8,
+    "filters": [
+      32,
+      32,
+      64,
+      64,
+      128,
+      128,
+      256
+    ],
+    "pooling": "GlobalAveragePooling2D",
+    "dense_units": [
+      128,
+      64,
+      24
+    ]
+  },
+  "training_config": {
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "epochs": 50
+  }
+}

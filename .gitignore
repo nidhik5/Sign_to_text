@@ -3,10 +3,8 @@ data/processed/
 data/corrupted/
 data/raw/
 
-# Model files (will be added after training)
-saved_models/*.h5
-saved_models/*.json
-saved_models/*.png
+# Model files - trained models are tracked in git
+# (comment out to track trained artifacts)
 
 # Python
 __pycache__/
