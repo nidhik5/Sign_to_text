@@ -1,0 +1,29 @@
+# Data files (can be regenerated via DVC pipeline)
+data/processed/
+data/corrupted/
+data/raw/
+
+# Model files - trained models are tracked in git
+# (comment out to track trained artifacts)
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
