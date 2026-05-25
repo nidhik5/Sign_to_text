@@ -1,0 +1,8 @@
+artifact_location: file:///d:/ADSP MLOps/Final Project/Sign_to_text/notebooks/../mlruns/361853910110512777
+creation_time: 1779656431503
+experiment_id: '361853910110512777'
+last_update_time: 1779656431503
+lifecycle_stage: active
+name: asl-sign-language-automl
+trace_location: null
+workspace: default

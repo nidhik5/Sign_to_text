@@ -1,0 +1,14 @@
+artifact_uri: file:///d:/ADSP MLOps/Final Project/Sign_to_text/notebooks/../mlruns/361853910110512777/97452fd346cf4e0386fdb3526c1db1ef/artifacts
+end_time: 1779656609386
+entry_point_name: ''
+experiment_id: '361853910110512777'
+lifecycle_stage: active
+run_id: 97452fd346cf4e0386fdb3526c1db1ef
+run_name: hyperband_automl_search
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779656609303
+status: 4
+tags: []
+user_id: 王彬杰

@@ -1,0 +1,16 @@
+creation_timestamp: 1779668628174
+current_stage: Production
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1779668632052
+model_id: m-1b1d0deb24434f2eb423dfeff65e0d6b
+name: asl-sign-language-cnn
+run_id: b7430b217cb843df8e35decf961cad44
+run_link: null
+source: models:/m-1b1d0deb24434f2eb423dfeff65e0d6b
+status: READY
+status_message: null
+storage_location: file:///d:/ADSP MLOps/Final Project/Sign_to_text/notebooks/../mlruns/361853910110512777/models/m-1b1d0deb24434f2eb423dfeff65e0d6b/artifacts
+user_id: null
+version: 1
+workspace: default

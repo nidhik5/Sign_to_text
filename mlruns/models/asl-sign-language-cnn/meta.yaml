@@ -1,0 +1,8 @@
+aliases: {}
+creation_timestamp: 1779668628074
+deployment_job_id: null
+deployment_job_state: null
+description: ASL Sign Language CNN — best model from Hyperband AutoML search
+last_updated_timestamp: 1779668632052
+name: asl-sign-language-cnn
+workspace: default

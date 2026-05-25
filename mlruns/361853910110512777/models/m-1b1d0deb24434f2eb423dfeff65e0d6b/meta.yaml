@@ -1,0 +1,10 @@
+artifact_location: file:///d:/ADSP MLOps/Final Project/Sign_to_text/notebooks/../mlruns/361853910110512777/models/m-1b1d0deb24434f2eb423dfeff65e0d6b/artifacts
+creation_timestamp: 1779668532114
+experiment_id: '361853910110512777'
+last_updated_timestamp: 1779668570065
+model_id: m-1b1d0deb24434f2eb423dfeff65e0d6b
+model_type: null
+name: model
+source_run_id: b7430b217cb843df8e35decf961cad44
+status: 2
+status_message: null

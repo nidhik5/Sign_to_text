@@ -1,0 +1,14 @@
+artifact_uri: file:///d:/ADSP MLOps/Final Project/Sign_to_text/notebooks/../mlruns/361853910110512777/32e0ce5ef4af42c498431245761378c4/artifacts
+end_time: 1779663348710
+entry_point_name: ''
+experiment_id: '361853910110512777'
+lifecycle_stage: active
+run_id: 32e0ce5ef4af42c498431245761378c4
+run_name: trial_0023
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779663348627
+status: 3
+tags: []
+user_id: 王彬杰

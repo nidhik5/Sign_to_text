@@ -1,0 +1,20 @@
+artifact_path: file:///d:/ADSP MLOps/Final Project/Sign_to_text/notebooks/../mlruns/361853910110512777/models/m-1b1d0deb24434f2eb423dfeff65e0d6b/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.14.1
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.11.15
+mlflow_version: 3.12.0
+model_id: m-1b1d0deb24434f2eb423dfeff65e0d6b
+model_size_bytes: 8397201
+model_uuid: m-1b1d0deb24434f2eb423dfeff65e0d6b
+prompts: null
+run_id: b7430b217cb843df8e35decf961cad44
+utc_time_created: '2026-05-25 00:22:12.248001'
