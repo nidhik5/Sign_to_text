@@ -135,7 +135,7 @@ Tuned parameters include:
 Add your model screenshots or prediction results below.
 
 ```md
-![Working Model](./images/model_output.jpeg)
+![Working Model](images/model_output.jpeg)
 ```
 
 ---
