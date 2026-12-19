@@ -114,6 +114,20 @@ Tuned parameters include:
 
 ---
 
+## 🌐 Try it in your browser
+The trained Deep-Progressive CNN runs client-side (no server) on the portfolio site: https://nidhik5.github.io/portfolio/sign-demo/
+
+---
+
+## ⚠️ Known limitations
+**1. Input scaling.** `data_versioning/src/preprocess.py` already divides pixels by 255, and `Deep_Progressive_CNN.ipynb` divides by 255 again. The saved model (`saved_models/deep_progressive_model.h5`) was therefore trained on `pixel / 65025`, and it only predicts correctly on inputs scaled the same way. When using the saved weights, feed `x / 255 / 255` (or remove one of the two divisions and retrain).
+
+**2. The reported accuracy is not an independent test result.** The notebook passes `validation_data=(x_test, y_test)`, so `sign_mnist_test.csv` also drives checkpointing, early stopping and learning-rate reduction. The "Test Accuracy: 99.90%" printed at the end equals the best validation accuracy because it is the same data. Treat it as a validation figure. A fair estimate needs a separate held-out set that is not used for model selection (ideally split by signer, which this dataset does not label).
+
+**3. Webcam images.** The model was trained on 28×28 Sign-MNIST images only. Photos from a webcam differ a lot in background, lighting and framing, so expect much lower accuracy there.
+
+---
+
 ## 🛠 Tech Stack
 * Python
 * TensorFlow / Keras
